@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-  <img src="./banner-light.svg" alt="Bilal Efe Uysal. Web ve masaüstü uygulamaları yapıyorum." width="100%">
+  <img src="./banner-light.svg" alt="Bilal Efe Uysal" width="100%">
 </picture>
+</p>
 
 [Şöbiyet Teknoloji](https://sobiyetech.com)'nin altı kurucu ortağından biriyim. Yıldız Teknik'in spor tesisleri için [rezervasyon sitesini](https://tesis.yildiz.edu.tr), İŞKUR Gençlik Programı için de [yönetim sistemini](https://iskur.yildiz.edu.tr) yaptık. Şimdi [SAHA 180](https://sobiyetech.com/urunler/saha-180) adında bir spor kamerası geliştiriyoruz.
 

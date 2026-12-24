@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" role="img" aria-label="Bilal Efe Uysal. Web ve masaüstü uygulamaları yapıyorum.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" role="img" aria-label="Bilal Efe Uysal">
 <style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.k{animation:k 6s ease-in-out infinite}@keyframes k{0%,35%{fill:#1b2a42}55%,90%{fill:#e9b44c}100%{fill:#1b2a42}}@media (prefers-reduced-motion:reduce){.k{animation:none;fill:#e9b44c}}</style>
 <rect width="840" height="210" rx="10" fill="#101b2d"/>
-<text x="40" y="100" font-size="46" font-weight="700" letter-spacing="-1" fill="#f2f5f9">Bilal Efe Uysal</text>
-<text x="42" y="138" font-size="21" fill="#9fb0c6">Web ve masaüstü uygulamaları yapıyorum</text>
+<text x="40" y="121" font-size="46" font-weight="700" letter-spacing="-1" fill="#f2f5f9">Bilal Efe Uysal</text>
 <text x="582.0" y="50" font-size="12" text-anchor="middle" fill="#9fb0c6">Pzt</text>
 <text x="632.0" y="50" font-size="12" text-anchor="middle" fill="#9fb0c6">Sal</text>
 <text x="682.0" y="50" font-size="12" text-anchor="middle" fill="#9fb0c6">Çar</text>
