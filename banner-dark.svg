@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" role="img" aria-label="Bilal Efe Uysal. Web ve masaüstü uygulamaları yapıyorum.">
+<style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.k{animation:k 6s ease-in-out infinite}@keyframes k{0%,35%{fill:#1b2a42}55%,90%{fill:#e9b44c}100%{fill:#1b2a42}}@media (prefers-reduced-motion:reduce){.k{animation:none;fill:#e9b44c}}</style>
+<rect width="840" height="210" rx="10" fill="#101b2d"/>
+<text x="40" y="100" font-size="46" font-weight="700" letter-spacing="-1" fill="#f2f5f9">Bilal Efe Uysal</text>
+<text x="42" y="138" font-size="21" fill="#9fb0c6">Web ve masaüstü uygulamaları yapıyorum</text>
+<text x="582.0" y="50" font-size="12" text-anchor="middle" fill="#9fb0c6">Pzt</text>
+<text x="632.0" y="50" font-size="12" text-anchor="middle" fill="#9fb0c6">Sal</text>
+<text x="682.0" y="50" font-size="12" text-anchor="middle" fill="#9fb0c6">Çar</text>
+<text x="732.0" y="50" font-size="12" text-anchor="middle" fill="#9fb0c6">Per</text>
+<text x="782.0" y="50" font-size="12" text-anchor="middle" fill="#9fb0c6">Cum</text>
+<text x="550" y="78.5" font-size="12" text-anchor="end" fill="#9fb0c6">17.00</text>
+<rect x="560" y="62" width="44" height="24" rx="4" fill="#1b2a42"/>
+<rect x="610" y="62" width="44" height="24" rx="4" fill="#1b2a42"/>
+<rect x="660" y="62" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect x="710" y="62" width="44" height="24" rx="4" fill="#1b2a42"/>
+<rect x="760" y="62" width="44" height="24" rx="4" fill="#1b2a42"/>
+<text x="550" y="108.5" font-size="12" text-anchor="end" fill="#9fb0c6">18.00</text>
+<rect x="560" y="92" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect x="610" y="92" width="44" height="24" rx="4" fill="#1b2a42"/>
+<rect x="660" y="92" width="44" height="24" rx="4" fill="#1b2a42"/>
+<rect x="710" y="92" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect x="760" y="92" width="44" height="24" rx="4" fill="#1b2a42"/>
+<text x="550" y="138.5" font-size="12" text-anchor="end" fill="#9fb0c6">19.00</text>
+<rect x="560" y="122" width="44" height="24" rx="4" fill="#1b2a42"/>
+<rect x="610" y="122" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect class="k" x="660" y="122" width="44" height="24" rx="4" fill="#1b2a42"/>
+<rect x="710" y="122" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect x="760" y="122" width="44" height="24" rx="4" fill="#e9b44c"/>
+<text x="550" y="168.5" font-size="12" text-anchor="end" fill="#9fb0c6">20.00</text>
+<rect x="560" y="152" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect x="610" y="152" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect x="660" y="152" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect x="710" y="152" width="44" height="24" rx="4" fill="#e9b44c"/>
+<rect x="760" y="152" width="44" height="24" rx="4" fill="#e9b44c"/>
+</svg>
